@@ -23,7 +23,17 @@ const imageVariants = {
 }
 
 export default function ProjectCard({ project, index = 0 }) {
-  const { title, description, image, icon: Icon, tags, github, demo, status } = project
+  const {
+    title,
+    description,
+    image,
+    icon: Icon,
+    tags,
+    github,
+    demo,
+    demoRel = 'noreferrer',
+    status,
+  } = project
 
   // Posición del cursor para el efecto "spotlight" y el borde luminoso
   const mouseX = useMotionValue(0)
@@ -129,7 +139,7 @@ export default function ProjectCard({ project, index = 0 }) {
               <a
                 href={demo}
                 target="_blank"
-                rel="noreferrer"
+                rel={demoRel}
                 className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-lg bg-accent-electric px-4 text-sm font-medium text-white transition hover:bg-accent-sky hover:shadow-glow-sm active:bg-accent-sapphire"
               >
                 <ExternalLink className="h-4 w-4" aria-hidden="true" />

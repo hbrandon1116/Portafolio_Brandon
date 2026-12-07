@@ -7,13 +7,12 @@ export const projects = [
     id: 'inventario',
     title: 'Defini - Sistema de gestión de inventario',
     description:
-      'Control de stock en tiempo real con alertas de reposición, historial de movimientos y reportes exportables.',
+      'Control de stock en tiempo real con alertas de reposición, historial de movimientos y reportes exportables. Diseñado para ejecución local, garantizando la continuidad operativa del negocio incluso sin conexión a internet o ante cortes de energía.',
     image: null,
     icon: Boxes,
     tags: ['React', 'Django', 'PostgreSQL'],
     github: 'https://github.com/hbrandon1116/Defini',
     demo: null,
-    status: 'En desarrollo',
   },
   {
     id: 'eventos',
@@ -35,7 +34,7 @@ export const projects = [
     icon: Wallet,
     tags: ['React', 'Vite', 'Supabase'],
     github: 'https://github.com/hbrandon1116/FinalFinancy',
-    demo: null,
-    status: 'En desarrollo',
+    demo: 'https://finalfinancy.vercel.app',
+    demoRel: 'noopener noreferrer',
   },
 ]
