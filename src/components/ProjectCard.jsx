@@ -32,6 +32,8 @@ export default function ProjectCard({ project, index = 0 }) {
     github,
     demo,
     demoRel = 'noreferrer',
+    demoLabel = 'Ver demo',
+    demoIcon: DemoIcon = ExternalLink,
     status,
   } = project
 
@@ -142,19 +144,21 @@ export default function ProjectCard({ project, index = 0 }) {
                 rel={demoRel}
                 className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-lg bg-accent-electric px-4 text-sm font-medium text-white transition hover:bg-accent-sky hover:shadow-glow-sm active:bg-accent-sapphire"
               >
-                <ExternalLink className="h-4 w-4" aria-hidden="true" />
-                Ver demo
+                <DemoIcon className="h-4 w-4" aria-hidden="true" />
+                {demoLabel}
               </a>
             )}
-            <a
-              href={github}
-              target="_blank"
-              rel="noreferrer"
-              className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-lg border border-white/15 px-4 text-sm font-medium text-zinc-200 transition hover:border-accent-cyan/60 hover:text-accent-cyan"
-            >
-              <Github className="h-4 w-4" aria-hidden="true" />
-              Código
-            </a>
+            {github && (
+              <a
+                href={github}
+                target="_blank"
+                rel="noreferrer"
+                className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-lg border border-white/15 px-4 text-sm font-medium text-zinc-200 transition hover:border-accent-cyan/60 hover:text-accent-cyan"
+              >
+                <Github className="h-4 w-4" aria-hidden="true" />
+                Código
+              </a>
+            )}
           </div>
         </div>
       </div>
