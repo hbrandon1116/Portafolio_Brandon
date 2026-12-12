@@ -1,4 +1,4 @@
-import { Boxes, CalendarDays, Wallet } from 'lucide-react'
+import { Boxes, CalendarDays, Download, Smartphone } from 'lucide-react'
 
 // Reemplaza `image` por la ruta de una captura real (ej. '/projects/inventario.png').
 // Si lo dejas en null, la tarjeta muestra un placeholder azul con el ícono.
@@ -26,15 +26,17 @@ export const projects = [
     demo: 'https://frontend-eventos-pi-seven.vercel.app',
   },
   {
-    id: 'finanzas',
-    title: 'FinalFinancy - App de finanzas personales',
+    id: 'finanzas-app',
+    title: 'App de finanzas personales (Android)',
     description:
-      'Registro de ingresos y gastos por categoría, presupuestos mensuales y gráficos para entender a dónde va tu dinero.',
+      'App móvil para registrar ingresos y gastos por categoría, controlar presupuestos mensuales y ver gráficos de a dónde va tu dinero. Descarga el APK e instálalo directamente en tu teléfono Android.',
     image: null,
-    icon: Wallet,
-    tags: ['React', 'Vite', 'Supabase'],
-    github: 'https://github.com/hbrandon1116/FinalFinancy',
-    demo: 'https://finalfinancy.vercel.app',
+    icon: Smartphone,
+    tags: ['React Native', 'Expo', 'Android'],
+    github: null,
+    demo: 'https://expo.dev/accounts/brandinz10/projects/app-finanzas/builds/56fcdd4e-e50d-4fe1-b601-de9a45a90dcf',
+    demoLabel: 'Descargar APK',
+    demoIcon: Download,
     demoRel: 'noopener noreferrer',
   },
 ]
