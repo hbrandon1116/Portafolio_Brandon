@@ -1,4 +1,4 @@
-import { Boxes, CalendarDays, Download, Smartphone } from 'lucide-react'
+import { Boxes, CalendarDays, Download, Shirt, Smartphone } from 'lucide-react'
 
 // Reemplaza `image` por la ruta de una captura real (ej. '/projects/inventario.png').
 // Si lo dejas en null, la tarjeta muestra un placeholder azul con el ícono.
@@ -27,16 +27,32 @@ export const projects = [
   },
   {
     id: 'finanzas-app',
-    title: 'App de finanzas personales (Android)',
+    title: 'FinalFinancy - App de finanzas personales (Android)',
     description:
       'App móvil para registrar ingresos y gastos por categoría, controlar presupuestos mensuales y ver gráficos de a dónde va tu dinero. Descarga el APK e instálalo directamente en tu teléfono Android.',
     image: null,
     icon: Smartphone,
     tags: ['React Native', 'Expo', 'Android'],
     github: null,
-    demo: 'https://expo.dev/accounts/brandinz10/projects/app-finanzas/builds/56fcdd4e-e50d-4fe1-b601-de9a45a90dcf',
+    demo: 'https://expo.dev/accounts/brandinz10/projects/app-finanzas/builds/714baabe-77e8-4bb4-820d-3951de00502e',
     demoLabel: 'Descargar APK',
     demoIcon: Download,
     demoRel: 'noopener noreferrer',
+  },
+  {
+    id: 'sprites',
+    title: 'Sprites - App para organizar tu armario',
+    description:
+      'App móvil y web para digitalizar tu armario: fotografía tus prendas y accesorios, arma outfits, registra cada vez que los usas y descubre cuáles son tus prendas más usadas y las olvidadas. Incluye cuentas con roles de administrador y una función de IA para generar la imagen del outfit y sugerir combinaciones.',
+    image: null,
+    icon: Shirt,
+    tags: ['React Native', 'Expo', 'TypeScript', 'Supabase'],
+    github: null,
+    demo: 'https://expo.dev/accounts/brandinz10/projects/app-ropa/builds/d1781964-1cb1-49a4-b986-ffcd3cb31425',
+    demoLabel: 'Descargar APK',
+    demoIcon: Download,
+    demoRel: 'noopener noreferrer',
+    web: 'https://sprites-keoy7mvfw-si-c353.vercel.app',
+    webLabel: 'Ver app web',
   },
 ]
