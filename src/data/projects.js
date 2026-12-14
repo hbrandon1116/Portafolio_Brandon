@@ -1,4 +1,32 @@
-import { Boxes, CalendarDays, Download, Shirt, Smartphone } from 'lucide-react'
+import {
+  Boxes,
+  CalendarDays,
+  Download,
+  ShieldCheck,
+  Shirt,
+  Smartphone,
+} from 'lucide-react'
+
+// Proyectos destacados: se muestran en su propia sección, antes del resto.
+export const featuredProjects = [
+  {
+    id: 'centinela',
+    title: 'Centinela',
+    subtitle: 'Escáner modular de vulnerabilidades',
+    description:
+      'Herramienta de ciberseguridad para auditar entornos autorizados: aplicaciones web, red e infraestructura, sistemas operativos, apps móviles, dispositivos IoT y dependencias de software. Clasifica cada hallazgo por severidad según CVSS v3 y genera informes HTML, JSON, Markdown y SARIF. Incluye un panel web multiusuario donde un super usuario aprueba qué activos puede analizar cada persona.',
+    highlights: [
+      'Módulos web, red, IoT, sistema, móvil y dependencias',
+      'Severidad CVSS 3.1 con referencias a CWE y OWASP',
+      'Control de alcance: nada se escanea sin autorización',
+      'Integración CI/CD con SARIF y GitHub Code Scanning',
+    ],
+    icon: ShieldCheck,
+    tags: ['Python', 'FastAPI', 'React', 'TypeScript', 'Supabase'],
+    link: 'https://centinela-panel-xzwf.onrender.com',
+    linkLabel: 'Ver Centinela',
+  },
+]
 
 // Reemplaza `image` por la ruta de una captura real (ej. '/projects/inventario.png').
 // Si lo dejas en null, la tarjeta muestra un placeholder azul con el ícono.

@@ -8,8 +8,9 @@ import {
   Server,
   Layers,
 } from 'lucide-react'
+import FeaturedProject from './components/FeaturedProject'
 import ProjectCard from './components/ProjectCard'
-import { projects } from './data/projects'
+import { featuredProjects, projects } from './data/projects'
 
 /* -------------------------------------------------------------------------- */
 /*  Configuración personal: edita estos datos                                 */
@@ -57,6 +58,7 @@ const stack = [
 const navLinks = [
   { href: '#sobre-mi', label: 'Sobre mí' },
   { href: '#stack', label: 'Stack' },
+  { href: '#destacados', label: 'Destacados' },
   { href: '#proyectos', label: 'Proyectos' },
   { href: '#contacto', label: 'Contacto' },
 ]
@@ -193,7 +195,7 @@ function Hero() {
         </motion.p>
 
         <motion.div variants={item} className="mt-10 flex flex-wrap gap-4">
-          <Button href="#proyectos">
+          <Button href="#destacados">
             Ver proyectos
             <ArrowDown className="h-4 w-4" aria-hidden="true" />
           </Button>
@@ -279,12 +281,31 @@ function Stack() {
   )
 }
 
+function Featured() {
+  if (featuredProjects.length === 0) return null
+  return (
+    <section id="destacados" className="scroll-mt-16 px-6 pt-28">
+      <div className="mx-auto max-w-6xl">
+        <SectionHeading
+          title="Proyectos destacados"
+          subtitle="Los trabajos de los que estoy más orgulloso."
+        />
+        <div className="space-y-10">
+          {featuredProjects.map((project) => (
+            <FeaturedProject key={project.id} project={project} />
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
 function Projects() {
   return (
     <section id="proyectos" className="scroll-mt-16 px-6 py-28">
       <div className="mx-auto max-w-6xl">
         <SectionHeading
-          title="Proyectos"
+          title="Otros proyectos"
           subtitle="Una selección de lo que he construido, con código y demo disponibles."
         />
         <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
@@ -399,6 +420,7 @@ export default function App() {
         <Hero />
         <About />
         <Stack />
+        <Featured />
         <Projects />
         <Contact />
       </main>
