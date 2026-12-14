@@ -23,7 +23,7 @@ export const featuredProjects = [
     ],
     icon: ShieldCheck,
     tags: ['Python', 'FastAPI', 'React', 'TypeScript', 'Supabase'],
-    link: 'https://centinela-panel.onrender.com',
+    link: 'https://centinela-panel-xzwf.onrender.com',
     linkLabel: 'Ver Centinela',
   },
 ]
