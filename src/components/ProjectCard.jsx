@@ -3,7 +3,7 @@ import {
   useMotionTemplate,
   useMotionValue,
 } from 'framer-motion'
-import { ExternalLink, Github } from 'lucide-react'
+import { ExternalLink, Github, Globe } from 'lucide-react'
 
 // Variantes: el padre controla la entrada (visible) y el hover;
 // los hijos con la misma etiqueta reaccionan automáticamente.
@@ -34,6 +34,8 @@ export default function ProjectCard({ project, index = 0 }) {
     demoRel = 'noreferrer',
     demoLabel = 'Ver demo',
     demoIcon: DemoIcon = ExternalLink,
+    web,
+    webLabel = 'Ver versión web',
     status,
   } = project
 
@@ -146,6 +148,17 @@ export default function ProjectCard({ project, index = 0 }) {
               >
                 <DemoIcon className="h-4 w-4" aria-hidden="true" />
                 {demoLabel}
+              </a>
+            )}
+            {web && (
+              <a
+                href={web}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex min-h-11 flex-1 items-center justify-center gap-2 rounded-lg border border-white/15 px-4 text-sm font-medium text-zinc-200 transition hover:border-accent-cyan/60 hover:text-accent-cyan"
+              >
+                <Globe className="h-4 w-4" aria-hidden="true" />
+                {webLabel}
               </a>
             )}
             {github && (
