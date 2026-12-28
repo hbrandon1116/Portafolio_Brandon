@@ -8,9 +8,10 @@ import {
   Server,
   Layers,
 } from 'lucide-react'
+import ClientProject from './components/ClientProject'
 import FeaturedProject from './components/FeaturedProject'
 import ProjectCard from './components/ProjectCard'
-import { featuredProjects, projects } from './data/projects'
+import { clientProjects, featuredProjects, projects } from './data/projects'
 
 /* -------------------------------------------------------------------------- */
 /*  Configuración personal: edita estos datos                                 */
@@ -58,6 +59,7 @@ const stack = [
 const navLinks = [
   { href: '#sobre-mi', label: 'Sobre mí' },
   { href: '#stack', label: 'Stack' },
+  { href: '#negocios', label: 'Negocios' },
   { href: '#destacados', label: 'Destacados' },
   { href: '#proyectos', label: 'Proyectos' },
   { href: '#contacto', label: 'Contacto' },
@@ -195,7 +197,7 @@ function Hero() {
         </motion.p>
 
         <motion.div variants={item} className="mt-10 flex flex-wrap gap-4">
-          <Button href="#destacados">
+          <Button href="#negocios">
             Ver proyectos
             <ArrowDown className="h-4 w-4" aria-hidden="true" />
           </Button>
@@ -274,6 +276,29 @@ function Stack() {
                 ))}
               </ul>
             </div>
+          ))}
+        </div>
+      </div>
+    </section>
+  )
+}
+
+function Clients() {
+  if (clientProjects.length === 0) return null
+  return (
+    <section id="negocios" className="scroll-mt-16 px-6 pt-28">
+      <div className="mx-auto max-w-6xl">
+        <SectionHeading
+          title="Negocios reales"
+          subtitle="Proyectos que hice para negocios locales, a partir de lo que cada uno necesitaba."
+        />
+        <div className="space-y-20">
+          {clientProjects.map((project, i) => (
+            <ClientProject
+              key={project.id}
+              project={project}
+              reverse={i % 2 === 1}
+            />
           ))}
         </div>
       </div>
@@ -420,6 +445,7 @@ export default function App() {
         <Hero />
         <About />
         <Stack />
+        <Clients />
         <Featured />
         <Projects />
         <Contact />

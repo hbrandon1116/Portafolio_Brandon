@@ -7,6 +7,54 @@ import {
   Smartphone,
 } from 'lucide-react'
 
+// Proyectos para negocios reales. Las imágenes están en public/projects.
+// Usa `link` si se puede visitar, o `privateNote` si el sistema es privado.
+export const clientProjects = [
+  {
+    id: 'cocina-y-tradicion',
+    business: 'Restaurante Cocina y Tradición',
+    title: 'Catálogo digital',
+    description:
+      'El restaurante necesitaba mostrar sus productos en línea. Le hice un catálogo que se hojea como un libro, desde el celular o el computador, y que lleva al cliente directo a WhatsApp para cotizar.',
+    highlights: [
+      'Platos con foto, descripción y precio',
+      'Índice para ir directo a cada sección',
+      'Botón para cotizar cada plato por WhatsApp',
+    ],
+    images: [
+      { src: '/projects/cocina-indice.webp', label: 'Índice', alt: 'Catálogo de Cocina y Tradición abierto en el índice y el tamal valluno' },
+      { src: '/projects/cocina-platos.webp', label: 'Platos', alt: 'Páginas del catálogo con tamal tolimense y almuerzos ejecutivos' },
+      { src: '/projects/cocina-temporada.webp', label: 'Temporada', alt: 'Páginas del catálogo con rollo de carne y pernil horneado' },
+      { src: '/projects/cocina-portada.webp', label: 'Portada', alt: 'Portada del catálogo de Cocina y Tradición' },
+    ],
+    tags: ['React', 'Vite', 'Tailwind CSS'],
+    link: 'https://cocinaytradicion.netlify.app',
+    linkLabel: 'Ver catálogo',
+  },
+  {
+    id: 'yumbileta',
+    business: 'Yumbileta, paletas y waffles',
+    title: 'Sistema de ventas',
+    description:
+      'El local llevaba en Excel la cuenta de lo que vendía. Le hice una aplicación web donde la caja registra cada venta tocando los productos, y el historial y los totales se llenan solos.',
+    highlights: [
+      'Cobro con cálculo automático de la devuelta',
+      'Resumen por producto, forma de pago y día',
+      'Descarga de las ventas en Excel',
+      'Usuarios con permisos de administrador o vendedor',
+    ],
+    images: [
+      { src: '/projects/yumbileta-vender.webp', label: 'Vender', alt: 'Pantalla de venta de Yumbileta con la cuenta y la devuelta' },
+      { src: '/projects/yumbileta-resumen.webp', label: 'Resumen', alt: 'Resumen de ventas de siete días por producto, forma de pago y día' },
+      { src: '/projects/yumbileta-ventas.webp', label: 'Ventas', alt: 'Historial de ventas con fecha, productos, forma de pago y valor' },
+      { src: '/projects/yumbileta-productos.webp', label: 'Productos', alt: 'Lista de productos con categoría y precio' },
+    ],
+    tags: ['JavaScript', 'Supabase', 'PostgreSQL'],
+    privateNote:
+      'Es un sistema interno, solo para el equipo del local. Las imágenes usan datos de ejemplo.',
+  },
+]
+
 // Proyectos destacados: se muestran en su propia sección, antes del resto.
 export const featuredProjects = [
   {
